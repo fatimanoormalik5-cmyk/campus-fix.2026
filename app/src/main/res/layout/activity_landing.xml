@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="28dp"
+    android:gravity="center_vertical"
+    android:background="#F7F8FC">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="STUDENT HUB"
+        android:textColor="#243B64"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.08" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="Everything you need,\nin one place."
+        android:textColor="#17243D"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:lineSpacingExtra="4dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="Manage your student account, profile and information easily."
+        android:textColor="#697386"
+        android:textSize="16sp"
+        android:lineSpacingExtra="3dp" />
+
+    <View
+        android:layout_width="55dp"
+        android:layout_height="4dp"
+        android:layout_marginTop="25dp"
+        android:background="#243B64" />
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="45dp"
+        android:text="LOGIN"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:backgroundTint="#243B64" />
+
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="14dp"
+        android:text="CREATE ACCOUNT"
+        android:textColor="#243B64"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:backgroundTint="#E3E8F2" />
+
+</LinearLayout>
