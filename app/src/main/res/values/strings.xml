@@ -1,3 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">My Application</string>
+
+    <string name="app_name">CampusFix</string>
+    <string name="campusfix">CAMPUSFIX</string>
+    <string name="logo_text">CF</string>
+
+    <!-- Landing Screen -->
+    <string name="landing_heading">A Better Campus\nStarts With You.</string>
+    <string name="landing_description">Report campus problems, track maintenance requests and help make your university a better place.</string>
+    <string name="campus_tagline">Your campus. Your voice.</string>
+    <string name="campus_message">Together, we can identify issues and improve campus facilities.</string>
+    <string name="login_button">Login to CampusFix</string>
+    <string name="register_button">Create an Account</string>
+    <string name="footer_text">CAMPUS MAINTENANCE MADE SIMPLE</string>
+
+    <!-- Register Screen -->
+    <string name="register_title">Create Account</string>
+    <string name="register_description">Join CampusFix and help improve your campus.</string>
+    <string name="full_name">Full Name</string>
+    <string name="email_address">Email Address</string>
+    <string name="student_id">Student ID</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="create_account">CREATE ACCOUNT</string>
+    <string name="register_footer">CAMPUSFIX - YOUR CAMPUS, YOUR VOICE</string>
+
+    <!-- Forgot Password Screen -->
+    <string name="forgot_title">Forgot Password?</string>
+    <string name="forgot_description">Enter your email address and we will help you reset your password.</string>
+    <string name="continue_button">CONTINUE</string>
+
+    <!-- Reset Password Screen -->
+    <string name="reset_title">Reset Password</string>
+    <string name="reset_description">Create a new password for your account.</string>
+    <string name="new_password">New Password</string>
+    <string name="confirm_new_password">Confirm New Password</string>
+    <string name="reset_password_button">RESET PASSWORD</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_label">MY PROFILE</string>
+    <string name="profile_heading">Student Information</string>
+    <string name="profile_name_placeholder">Student Name</string>
+    <string name="profile_email_placeholder">student@email.com</string>
+    <string name="profile_student_id">Student ID: 0000</string>
+    <string name="profile_department">Department: Software Engineering</string>
+    <string name="profile_semester">Semester: 4th</string>
+    <string name="logout_button">LOG OUT</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_description">Sign in to continue to CampusFix.</string>
+    <string name="email_label">EMAIL</string>
+    <string name="password_label">PASSWORD</string>
+    <string name="login_email_hint">Enter your email</string>
+    <string name="login_password_hint">Enter your password</string>
+    <string name="sign_in_button">SIGN IN</string>
+    <string name="login_register_text">Do not have an account? Register</string>
+
 </resources>

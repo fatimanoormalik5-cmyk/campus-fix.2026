@@ -32,7 +32,6 @@ public class LoginActivity extends AppCompatActivity {
         tvForgot = findViewById(R.id.tvForgot);
         tvRegister = findViewById(R.id.tvRegister);
 
-        // Login button
         btnLogin.setOnClickListener(v -> {
 
             String email = etEmail.getText().toString().trim();
@@ -50,14 +49,13 @@ public class LoginActivity extends AppCompatActivity {
 
                 Intent intent = new Intent(
                         LoginActivity.this,
-                        ProfileActivity.class
+                        DashboardActivity.class
                 );
 
                 startActivity(intent);
             }
         });
 
-        // Forgot password
         tvForgot.setOnClickListener(v -> {
 
             Intent intent = new Intent(
@@ -68,7 +66,6 @@ public class LoginActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
-        // Register
         tvRegister.setOnClickListener(v -> {
 
             Intent intent = new Intent(

@@ -3,6 +3,7 @@ package com.example.myapplication;
 import android.content.Intent;
 import android.os.Bundle;
 import android.os.Handler;
+import android.os.Looper;
 
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -15,15 +16,16 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-        new Handler().postDelayed(new Runnable() {
-            @Override
-            public void run() {
+        new Handler(Looper.getMainLooper()).postDelayed(() -> {
 
-                Intent intent = new Intent(MainActivity.this, LandingActivity.class);
-                startActivity(intent);
+            Intent intent = new Intent(
+                    MainActivity.this,
+                    LandingActivity.class
+            );
 
-                finish();
-            }
+            startActivity(intent);
+            finish();
+
         }, SPLASH_TIME);
     }
 }

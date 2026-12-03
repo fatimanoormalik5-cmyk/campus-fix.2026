@@ -1,67 +1,126 @@
 <?xml version="1.0" encoding="utf-8"?>
-
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="28dp"
-    android:gravity="center_vertical"
-    android:background="#F7F8FC">
+    android:background="@color/navy"
+    android:fillViewport="true">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="STUDENT HUB"
-        android:textColor="#243B64"
-        android:textSize="16sp"
-        android:textStyle="bold"
-        android:letterSpacing="0.08" />
-
-    <TextView
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="18dp"
-        android:text="Everything you need,\nin one place."
-        android:textColor="#17243D"
-        android:textSize="32sp"
-        android:textStyle="bold"
-        android:lineSpacingExtra="4dp" />
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="26dp">
 
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="15dp"
-        android:text="Manage your student account, profile and information easily."
-        android:textColor="#697386"
-        android:textSize="16sp"
-        android:lineSpacingExtra="3dp" />
+        <!-- App Name -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/campusfix"
+            android:textColor="@color/teal"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.15" />
 
-    <View
-        android:layout_width="55dp"
-        android:layout_height="4dp"
-        android:layout_marginTop="25dp"
-        android:background="#243B64" />
+        <!-- App Logo -->
+        <TextView
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_marginTop="65dp"
+            android:background="@drawable/bg_card"
+            android:gravity="center"
+            android:text="@string/logo_text"
+            android:textColor="@color/teal"
+            android:textSize="42sp"
+            android:textStyle="bold" />
 
-    <Button
-        android:id="@+id/btnLogin"
-        android:layout_width="match_parent"
-        android:layout_height="56dp"
-        android:layout_marginTop="45dp"
-        android:text="LOGIN"
-        android:textColor="#FFFFFF"
-        android:textSize="15sp"
-        android:textStyle="bold"
-        android:backgroundTint="#243B64" />
+        <!-- Main Heading -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:gravity="center"
+            android:text="@string/landing_heading"
+            android:textColor="@color/white"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:lineSpacingExtra="5dp" />
 
-    <Button
-        android:id="@+id/btnRegister"
-        android:layout_width="match_parent"
-        android:layout_height="56dp"
-        android:layout_marginTop="14dp"
-        android:text="CREATE ACCOUNT"
-        android:textColor="#243B64"
-        android:textSize="15sp"
-        android:textStyle="bold"
-        android:backgroundTint="#E3E8F2" />
+        <!-- Description -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:gravity="center"
+            android:text="@string/landing_description"
+            android:textColor="@color/light_text"
+            android:textSize="15sp"
+            android:lineSpacingExtra="6dp" />
 
-</LinearLayout>
+        <!-- Information Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="42dp"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/campus_tagline"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/campus_message"
+                android:textColor="@color/light_text"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+        <!-- Login Button -->
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="35dp"
+            android:background="@drawable/bg_button"
+            android:text="@string/login_button"
+            android:textAllCaps="false"
+            android:textColor="@color/navy"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- Register Button -->
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_card"
+            android:text="@string/register_button"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="16sp" />
+
+        <!-- Footer -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="35dp"
+            android:layout_marginBottom="20dp"
+            android:text="@string/footer_text"
+            android:textColor="@color/light_text"
+            android:textSize="11sp"
+            android:letterSpacing="0.12" />
+
+    </LinearLayout>
+
+</ScrollView>

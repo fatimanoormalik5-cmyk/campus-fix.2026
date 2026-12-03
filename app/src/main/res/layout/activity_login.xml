@@ -3,7 +3,8 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F7F8FC">
+    android:background="@color/navy"
+    android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -12,11 +13,22 @@
         android:padding="28dp">
 
         <TextView
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/bg_button"
+            android:gravity="center"
+            android:text="@string/logo_text"
+            android:textColor="@color/navy"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="35dp"
-            android:text="Welcome back"
-            android:textColor="#17243D"
+            android:layout_marginTop="30dp"
+            android:text="@string/login_title"
+            android:textColor="@color/white"
             android:textSize="30sp"
             android:textStyle="bold" />
 
@@ -24,16 +36,16 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:text="Sign in to continue to Student Hub"
-            android:textColor="#697386"
+            android:text="@string/login_description"
+            android:textColor="@color/light_text"
             android:textSize="15sp" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="40dp"
-            android:text="EMAIL"
-            android:textColor="#243B64"
+            android:layout_marginTop="35dp"
+            android:text="@string/email_label"
+            android:textColor="@color/teal"
             android:textSize="12sp"
             android:textStyle="bold" />
 
@@ -42,17 +54,20 @@
             android:layout_width="match_parent"
             android:layout_height="55dp"
             android:layout_marginTop="7dp"
-            android:hint="Enter your email"
+            android:background="@drawable/bg_input"
+            android:hint="@string/login_email_hint"
             android:inputType="textEmailAddress"
+            android:autofillHints="username"
             android:padding="15dp"
-            android:backgroundTint="#AAB4C7" />
+            android:textColor="@color/white"
+            android:textColorHint="@color/light_text" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="20dp"
-            android:text="PASSWORD"
-            android:textColor="#243B64"
+            android:text="@string/password_label"
+            android:textColor="@color/teal"
             android:textSize="12sp"
             android:textStyle="bold" />
 
@@ -61,20 +76,23 @@
             android:layout_width="match_parent"
             android:layout_height="55dp"
             android:layout_marginTop="7dp"
-            android:hint="Enter your password"
+            android:background="@drawable/bg_input"
+            android:hint="@string/login_password_hint"
             android:inputType="textPassword"
+            android:autofillHints="password"
             android:padding="15dp"
-            android:backgroundTint="#AAB4C7" />
+            android:textColor="@color/white"
+            android:textColorHint="@color/light_text" />
 
         <Button
             android:id="@+id/btnLogin"
             android:layout_width="match_parent"
             android:layout_height="56dp"
             android:layout_marginTop="28dp"
-            android:text="SIGN IN"
-            android:textColor="#FFFFFF"
-            android:textStyle="bold"
-            android:backgroundTint="#243B64" />
+            android:background="@drawable/bg_button"
+            android:text="@string/sign_in_button"
+            android:textColor="@color/navy"
+            android:textStyle="bold" />
 
         <TextView
             android:id="@+id/tvForgot"
@@ -82,8 +100,8 @@
             android:layout_height="wrap_content"
             android:layout_gravity="center"
             android:layout_marginTop="20dp"
-            android:text="Forgot Password?"
-            android:textColor="#243B64"
+            android:text="@string/forgot_title"
+            android:textColor="@color/teal"
             android:textSize="14sp"
             android:textStyle="bold" />
 
@@ -93,8 +111,8 @@
             android:layout_height="wrap_content"
             android:layout_gravity="center"
             android:layout_marginTop="30dp"
-            android:text="Don't have an account?  Register"
-            android:textColor="#697386"
+            android:text="@string/login_register_text"
+            android:textColor="@color/light_text"
             android:textSize="14sp" />
 
     </LinearLayout>
